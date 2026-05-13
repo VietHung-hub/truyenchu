@@ -1,0 +1,112 @@
+
+:root {
+    --bg-color: #1a1a1a;
+    --text-color: #e0e0e0;
+    --accent-color: #ff4d4d;
+    --card-bg: #2a2a2a;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+h1 { color: var(--accent-color); }
+
+.toc {
+    background: var(--card-bg);
+    padding: 20px;
+    border-radius: 8px;
+}
+
+#chapter-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 10px;
+}
+
+.chapter-item {
+    padding: 10px;
+    border-bottom: 1px solid #333;
+    text-decoration: none;
+    color: var(--text-color);
+    transition: 0.3s;
+}
+
+.chapter-item:hover {
+    background: #3d3d3d;
+    color: var(--accent-color);
+}
+
+/* Reader Styles */
+.reader-container {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 15px;
+}
+
+.top-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #333;
+    position: sticky;
+    top: 0;
+    background: var(--bg-color);
+}
+
+.back-link { color: var(--accent-color); text-decoration: none; font-weight: bold; }
+
+#text-body {
+    font-size: 1.1rem;
+    white-space: pre-wrap;
+    margin: 30px 0;
+}
+
+.navigation {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 0 50px;
+}
+
+.nav-btn {
+    background: var(--card-bg);
+    color: white;
+    border: 1px solid var(--accent-color);
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.nav-btn:disabled { opacity: 0.3; cursor: not-allowed; }
+
+.btn-primary {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
+    background: var(--accent-color);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.hidden { display: none; }
